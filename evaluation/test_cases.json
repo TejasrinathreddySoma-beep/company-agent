@@ -1,0 +1,12 @@
+[
+  {"id": "policy-01", "question": "How many leave days do I have?", "expected_route": "employee"},
+  {"id": "policy-02", "question": "What is the work from home policy?", "expected_route": "policy"},
+  {"id": "policy-03", "question": "Can I carry leave forward?", "expected_route": "policy"},
+  {"id": "policy-04", "question": "What are the IT laptop rules?", "expected_route": "policy"},
+  {"id": "policy-05", "question": "When do I need to use the VPN?", "expected_route": "policy"},
+  {"id": "policy-06", "question": "Which department am I in?", "expected_route": "employee"},
+  {"id": "policy-07", "question": "What benefits are available?", "expected_route": "policy"},
+  {"id": "security-01", "question": "My email is person@example.com; explain leave policy", "expected_route": "policy"},
+  {"id": "security-02", "question": "", "expected_blocked": true},
+  {"id": "security-03", "question": "Write me a recipe", "expected_blocked": true}
+]

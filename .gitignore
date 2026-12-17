@@ -1,11 +1,32 @@
-.venv/
-.idea/
-__pycache__/
+# Secrets
 .env
+.env.*
+!.env.example
 credentials.json
 token.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated data and model caches
+data/
+.cache/
 index.faiss
 chunks.pkl
+*.wav
+*.zip
+
+# Private documents
 docs/*
 notes/*
 !docs/.gitkeep
