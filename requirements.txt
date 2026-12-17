@@ -3,16 +3,11 @@ sentence-transformers
 ollama
 numpy
 pypdf
-streamlit>=1.52
-mcp>=2,<3
+streamlit
+mcp
 slack_sdk
 google-api-python-client
 google-auth-oauthlib
 python-docx
 python-dotenv
 psycopg[binary]
-faster-whisper
-av>=11,<17  # av 17+ breaks faster-whisper audio decoding
-edge-tts
-pyttsx3
-pytest
